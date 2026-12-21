@@ -8,6 +8,14 @@
     <persistence-unit name="miUnidadPersistencia">
         <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
 
+        <class>com.concesionario.model.Coche</class>
+        <class>com.concesionario.model.Concesionario</class>
+        <class>com.concesionario.model.Equipamiento</class>
+        <class>com.concesionario.model.Mecanico</class>
+        <class>com.concesionario.model.Propietario</class>
+        <class>com.concesionario.model.Reparacion</class>
+        <class>com.concesionario.model.Venta</class>
+
         <properties>
             <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/concesionario"/>
             <property name="jakarta.persistence.jdbc.user" value="usuario"/>
